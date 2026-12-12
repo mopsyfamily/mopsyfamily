@@ -12,7 +12,7 @@
   <a href="https://t.me/mopsyfamily">Telegram</a>
 </p>
 
-MOPSY is a token launchpad on Elysium (chain 99901). A launch is one transaction: it deploys a fixed-supply token and
+MOPSY is a token launchpad on Elysium. A launch is one transaction: it deploys a fixed and custom supply token and
 puts the supply into a Uniswap v4 pool, or onto a bonding curve that graduates into one. Pool liquidity is locked
 permanently, and the contracts have no upgrade path.
 
